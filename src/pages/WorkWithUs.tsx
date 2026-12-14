@@ -476,7 +476,7 @@ const WorkWithUs = ({
               >
                 <h1 className={`text-4xl md:text-5xl font-serif text-primary mb-6 leading-tight ${isAr ? "!font-bold" : "font-bold"}`}>
                   {isAr
-                    ? "الحياة في مستشفى رويال حياة"
+                    ? "عائلة رويال حياة"
                     : "Life at Royale Hayat Hospital"}
                 </h1>
                 <div className="work-body-copy space-y-4 font-body tracking-normal text-[13px] sm:text-sm text-foreground leading-relaxed text-start">

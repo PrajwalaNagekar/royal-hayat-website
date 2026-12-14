@@ -65,7 +65,7 @@ const LifePhotoCarousel = ({
             className="w-full text-accent text-xs tracking-[0.3em] uppercase font-body mb-3 !text-center"
             style={{ textAlign: "center" }}
           >
-            {isAr ? "حياة في رويال حياة" : "Life at Royale Hayat"}
+            {isAr ? "عائلة رويال حياة" : "Life at Royale Hayat"}
           </p>
           <h2 className="text-2xl md:text-3xl font-serif text-foreground text-center">{title}</h2>
           {subtitle && (
