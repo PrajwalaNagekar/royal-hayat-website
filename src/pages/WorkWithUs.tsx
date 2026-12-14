@@ -578,7 +578,7 @@ const WorkWithUs = ({
           <div className="container mx-auto px-3 md:px-6">
             <div className="text-center mb-8">
               <p className="text-accent text-xs tracking-[0.3em] uppercase font-body mb-3 !text-center">
-                {isAr ? "التكريم والتقدير" : "Life at Royale Hayat"}
+                {isAr ? "حياة في رويال حياة" : "Life at Royale Hayat"}
               </p>
               <div className="mt-4 space-y-2">
                 <h3 className={`text-xl md:text-4xl font-serif text-foreground ${isAr ? "!font-bold" : "font-bold"}`}>
